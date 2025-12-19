@@ -1,0 +1,254 @@
+:root {
+  --primary-color: #000;
+  --secondary-color: #6c757d;
+  --accent-color: #0d6efd;
+  --light-bg: #f8f9fa;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #212529;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.text-small {
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.navbar-brand {
+  font-weight: 800;
+  font-size: 1.5rem;
+  letter-spacing: -1px;
+}
+
+.nav-link {
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: #000 !important;
+  transition: opacity 0.2s;
+}
+
+.nav-link:hover {
+  opacity: 0.7;
+}
+
+.nav-icons .btn-link {
+  color: #000;
+  text-decoration: none;
+}
+
+.hero-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+  transition: transform 0.3s ease;
+}
+
+.hero-main {
+  background-color: #e3f2fd;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  padding: 40px;
+}
+
+.hero-title {
+  font-size: 3rem;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero-banner {
+  height: 240px;
+  margin-bottom: 20px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  border-radius: 4px;
+}
+
+.hero-banner.red {
+  background-color: #dc3545;
+}
+
+.hero-banner.fashion {
+  background-color: #f8f9fa;
+}
+
+.hero-banner:last-child {
+  margin-bottom: 0;
+}
+
+.btn-shop {
+  border-bottom: 2px solid #000;
+  border-radius: 0;
+  padding: 0 0 5px 0;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  color: #000;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.btn-shop:hover {
+  color: #000;
+  opacity: 0.7;
+}
+
+.btn-dark-custom {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  border-radius: 0;
+  padding: 10px 30px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.btn-dark-custom:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+.discount-section {
+  background-color: #f3f3f3;
+  position: relative;
+  overflow: hidden;
+}
+
+.discount-bg-text {
+  position: absolute;
+  font-size: 15rem;
+  font-weight: 900;
+  color: rgba(0,0,0,0.03);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  white-space: nowrap;
+  line-height: 0;
+}
+
+.product-card {
+  border: none;
+  background: transparent;
+  margin-bottom: 30px;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-img-wrapper {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1/1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-img {
+  max-width: 100%;
+  max-height: 100%;
+  mix-blend-mode: multiply;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-img {
+  transform: scale(1.05);
+}
+
+.product-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.product-price {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #000;
+}
+
+.collection-card {
+  background-color: #f8f9fa;
+  height: 400px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px;
+}
+
+.collection-img {
+  position: absolute;
+  right: -50px;
+  bottom: -50px;
+  width: 70%;
+  transition: transform 0.3s ease;
+}
+
+.collection-card:hover .collection-img {
+  transform: scale(1.05) translate(-10px, -10px);
+}
+
+.footer {
+  font-size: 0.85rem;
+}
+
+.footer-title {
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+}
+
+.footer-link {
+  color: #6c757d;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 10px;
+  transition: color 0.2s;
+}
+
+.footer-link:hover {
+  color: #000;
+}
+
+.footer-brand-text {
+  font-size: 5rem;
+  font-weight: 900;
+  color: #f3f3f3;
+  text-align: center;
+  line-height: 1;
+  margin-top: 50px;
+  letter-spacing: -2px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease forwards;
+}
